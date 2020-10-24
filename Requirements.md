@@ -1,8 +1,8 @@
 # Requirements
-Docker version 19.03.13
-Docker-compose version 1.27.4
-MongoDB
-Java 11
+* Docker version 19.03.13
+* Docker-compose version 1.27.4
+* MongoDB
+* Java 11
 
 ## Installing JAVA 11 (Ubuntu)
 `sudo add-apt-repository ppa:openjdk-r/ppa`
