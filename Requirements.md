@@ -3,6 +3,7 @@
 * Docker-compose version 1.27.4
 * MongoDB
 * Java 11
+* RabbitMQ
 
 ## Installing JAVA 11 (Ubuntu)
 `sudo add-apt-repository ppa:openjdk-r/ppa`
